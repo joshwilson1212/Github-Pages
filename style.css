@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
 
 :root{
-    --base-color: #ffffff;
-    --text-color: #000000;
+    --base-color: #001d3d;
+    --text-color: #ffd60a;
     --primary-color: #ffc06e;
     --secondary-color: #8D8DFF;
-    --color-1: #F9F6F3;
-    --color-2: #F9F6F3;
-    --color-3: #F9F6F3;
+    --color-1: #003566;
+    --color-2: #003566;
+    --color-3: #003566;
 }
 
 *{
@@ -26,9 +26,14 @@ body{
     background-color: var(--base-color);
 }
 
+section#nav-bar{
+    padding: 20px;
+    
+}
+
 nav{
-    margin: 1em auto 3em auto;
-    width: min(1000px, 100%);
+    align-self: center;
+    background-color: var(--color-1);
 }
 
 nav ul {
@@ -55,7 +60,7 @@ nav a:hover{
 
 header, section{
     margin: 2em auto;
-    width: min(75em,100%);
+    width: min(85em,100%);
     background-color:  var(--color-1);
     padding: min(2em, 15%);
     border-radius: 1em;
