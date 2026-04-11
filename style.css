@@ -51,12 +51,25 @@ nav li:first-child{
 
 nav a{
     text-decoration: none;
-    color: var(--text-color)
+    color: var(--text-color);
 }
 
 nav a:hover{
     text-decoration: underline;
 }
+
+section ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+section ul a{
+    color: var(--text-color);
+    display: block;
+    margin-bottom: 50px;
+}
+
 
 header, section{
     margin: 2em auto;
@@ -73,8 +86,6 @@ header, section{
     flex-wrap: wrap;
     gap: 3em;
 }
-
-
 
 header img{
     max-width: 100%;
@@ -129,6 +140,32 @@ section#my-work{
     "img-1 img-1 img-4 img-5";
     gap: 1em;
 }
+
+
+
+.skills{
+    margin-top: 3em;
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+    "icon-1 icon-4 icon-7"
+    "icon-2 icon-5 icon-8"
+    "icon-3 icon-6 icon-9";
+    gap:1em;
+}
+
+.skills div{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.skills span{
+    font-size: 2rem;
+}
+
 
 .grid-container img{
     height: 100%;
@@ -186,6 +223,7 @@ header .text-container{
 }
 }
 
+
 @media(max-width: 640px){
     nav li{
         display: none;
@@ -201,6 +239,11 @@ header .text-container{
     }
 
     .grid-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .skills{
         display: flex;
         flex-direction: column;
     }
